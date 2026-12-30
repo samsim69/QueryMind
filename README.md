@@ -7,6 +7,17 @@ It supports **Google Gemini** and **Ollama**, allowing users to interact with st
 
 ---
 
+## Application Screenshots
+
+### Main Interface
+![QueryMind main interface](screenshots/querymind-home.png)
+
+### Query Execution and Results
+![QueryMind query results](screenshots/querymind-query-results.png)
+
+### Recent Chats
+![QueryMind recent chats](screenshots/querymind-recent-chats.png)
+
 ## Features
 
 - **Natural Language to SQL:** Convert plain-English questions into SQL queries.
